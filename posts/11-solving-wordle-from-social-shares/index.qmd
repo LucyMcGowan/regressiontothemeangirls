@@ -15,7 +15,7 @@ categories: [wordle, python, analysis] # lower-case tags (reuse existing ones wh
 ## Context, Please
 
 ::: {.callout-important}
-This is an offert to "solve" Wordle from the social media shares on Blue Sky. Links to:
+This is an effort to "solve" Wordle from the social media shares on Blue Sky. Links to:
 
 * [Source Code](https://github.com/astrowonk/BlueSkyWordle)
 * [Web App to Explore the data and solutions](https://marcoshuerta.com/dash/bs_wordle_solver/)
@@ -103,4 +103,7 @@ You can view my 100% (ha!) success rate and explore the data via [this dash app]
 ## Other Topics I mentioned on the podcast!
 
 * [Google's dubious ad about baseball and the Full Moon Myth](https://marcoshuerta.com/posts/full-moon-myth/). I merged together moon phase data and baseball stats to show any correlation with the full moon and baseball stats was like bad p-hacking and small number statistics result.
-* [A rebuttal to the "A baby's sex may not be a coin toss" paper](https://marcoshuerta.com/posts/baby-births/). There was a paper that got a lot of press attention thaht suggested some moms are predisposed to be more likely to have boys or girls (a beta binomial distribution, some moms are 60% boys, etc.). I ran simulations and analyzed their data to show it's a stopping effect. (i.e. people are more likely to choose to have a third baby when the first two are the same sex.)
+* [A rebuttal to the "A baby's sex may not be a coin toss" paper](https://marcoshuerta.com/posts/baby-births/). There was a [paper](https://www.science.org/doi/10.1126/sciadv.adu7402) that got a lot of [press](https://www.science.org/content/article/why-do-some-moms-have-more-boys-girls-or-vice-versa-new-study-provides-clues) attention thaht suggested some moms are predisposed to be more likely to have boys or girls (a beta binomial distribution, some moms are 60% boys, etc.). I ran simulations and analyzed their data to show it's a stopping effect. (i.e. people are more likely to choose to have a third baby when the first two are the same sex.)
+* [An analysis of zodiac sign and Covid vaccination rates in Salt Lake](https://marcoshuerta.com/posts/salt-lake-zodiac/). A belated response to Salt Lake County's viral Twitter post from 2021.
+* [PhD Comics on Science News Cycle](https://phdcomics.com/comics/archive.php?comicid=1174)
+* [Birth Month and Latitude in the United States](https://marcoshuerta.com/posts/birth-month-and-latitude/). I made this for the Plotnine contest in 2024.
